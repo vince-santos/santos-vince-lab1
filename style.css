@@ -1,0 +1,221 @@
+:root{
+    --primary-dark: #1a252f;
+    --primary-accent: #4a5d6e;
+    --accent-hover: #637d97;
+    --bg-light: #f8f8fa;
+    --text-main: #333333;
+    --text-muted: #6c757d;
+    --border-color: #e9ecef;
+    --font-size-h1: 2.5rem;
+    --font-size-h2: 1.75rem;
+    --font-size-h3: 1.25rem;
+    --font-size-body: 1rem;
+    --font-size-sub: 0.875rem;
+}
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: var(--font-size-body);
+    line-height: 1.6;
+    color: var(--text-main);
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: var(--font-size-h1);
+    color: var(--primary-dark);
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+    color: var(--primary-dark);
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: var(--font-size-h3);
+    color: var(--primary-accent);
+}
+
+p {
+    margin-bottom: 1rem;
+}
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.25rem 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .brand {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--primary-dark);
+    text-decoration: none;
+}
+
+nav .navbuttons a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav .navbuttons a:hover {
+    color: var(--primary-accent);
+}
+
+.profile-image-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.profile-avatar {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 4px solid var(--border-color);
+}
+
+.section-subtitle {
+    display: block;
+    font-size: var(--font-size-sub);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--primary-accent);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.tagline {
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.btn-group-custom {
+    margin-top: 1.5rem;
+}
+
+.custom-btn-primary, 
+.custom-btn-secondary {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: var(--font-size-sub);
+    transition: all 0.3s ease;
+    margin-right: 0.75rem;
+}
+
+.custom-btn-primary {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+}
+
+.custom-btn-primary:hover {
+    background-color: var(--primary-accent);
+    transform: translateY(-2px); 
+}
+
+.custom-btn-secondary {
+    background-color: transparent;
+    color: var(--primary-dark);
+    border: 2px solid var(--primary-dark);
+}
+
+.custom-btn-secondary:hover {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.section-divider {
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    margin: 3.5rem 0;
+}
+
+.portfolio-card {
+    background-color: var(--bg-light);
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 6px;
+    height: 100%;
+}
+
+.portfolio-card p {
+    color: var(--text-muted);
+    font-size: var(--font-size-sub);
+    margin-bottom: 0;
+}
+
+
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.25rem;
+    height: 100%;
+}
+
+.project-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--primary-accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: var(--font-size-sub);
+    margin-top: 0.5rem;
+}
+
+.project-link:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+.text-center-custom {
+    text-align: center;
+}
+
+.custom-address {
+    font-style: normal;
+    margin-top: 1rem;
+}
+
+.custom-address a {
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.custom-address a:hover {
+    color: var(--primary-accent);
+    text-decoration: underline;
+}
+
+footer {
+    background-color: var(--bg-light);
+    border-top: 1px solid var(--border-color);
+    margin-top: 5rem;
+}
+
+footer p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: var(--font-size-sub);
+}
